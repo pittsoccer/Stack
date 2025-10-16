@@ -1,2 +1,2 @@
 # Stack
-CS-255 | Lesson 10/16/25
+CS-255 | Lesson 10/15/25
